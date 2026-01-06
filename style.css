@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html , body{
+    height: 100%;
+    width: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    padding: 1rem;
+    gap: 2rem;
+    color: white;
+    background-color: rgba(0, 0, 0, 0.908);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+.card {
+    max-width: 350px;
+    width: 100%;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    background-color: rgba(68, 65, 65, 0.234);
+    border-radius: 1rem;
+}
+
+.profile-image {
+    margin: auto;
+}
+
+.profile-image img {
+    max-width: 75px;
+    border-radius: 50%;
+}
+
+.address {
+    font-size: 0.765rem;
+    color: rgb(167, 249, 4);
+    font-weight: 600;
+    margin: 0.5rem 0.675rem;
+} 
+
+ p {
+    font-size: 0.775rem;
+}
+
+.account-list {
+    width: 95%;
+}
+
+ul li {
+    list-style: none;
+    font-size: 0.775rem;
+    font-weight: 600;
+    background-color: rgb(65, 61, 61);
+    border-radius:0.5rem;
+}
+
+.list {
+    padding: 0.65rem 3.5rem ;
+    margin: 0.70rem;
+    cursor: pointer;
+}
